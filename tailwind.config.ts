@@ -21,6 +21,14 @@ const config: Config = {
           mid: "#f59e0b",
           bad: "#ef4444",
         },
+        // Acento de marca PixelForge: naranja forja / metal fundido.
+        forge: {
+          300: "#ffb37a",
+          400: "#ff9a4d",
+          500: "#f97316",
+          600: "#ea580c",
+          700: "#c2410c",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],

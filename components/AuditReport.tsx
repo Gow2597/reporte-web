@@ -42,7 +42,7 @@ export function AuditReport({
         </p>
         <button
           onClick={onReset}
-          className="mt-6 inline-block rounded-lg bg-emerald-500 px-5 py-2.5 font-semibold text-ink-950 hover:bg-emerald-400"
+          className="mt-6 inline-block rounded-lg bg-forge-500 px-5 py-2.5 font-semibold text-ink-950 hover:bg-forge-400"
         >
           Probar otra URL
         </button>
@@ -171,7 +171,7 @@ export function AuditReport({
       </section>
 
       <p className="mt-10 text-center text-xs text-slate-600">
-        WebAudit · Reporte generado automáticamente. Las recomendaciones son
+        PixelForge · Reporte generado automáticamente. Las recomendaciones son
         orientativas.
       </p>
     </main>

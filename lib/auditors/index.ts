@@ -148,7 +148,7 @@ async function fetchPage(url: string): Promise<FetchedPage | null> {
       signal: controller.signal,
       headers: {
         "User-Agent":
-          "Mozilla/5.0 (compatible; WebAuditBot/0.1; +https://webaudit.app)",
+          "Mozilla/5.0 (compatible; PixelForgeBot/0.1; +https://pixelforge.app)",
         Accept: "text/html,application/xhtml+xml",
       },
     });

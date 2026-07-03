@@ -266,7 +266,7 @@ async function resourceExists(url: string): Promise<boolean> {
       method: "GET",
       redirect: "follow",
       signal: controller.signal,
-      headers: { "User-Agent": "WebAuditBot/0.1" },
+      headers: { "User-Agent": "PixelForgeBot/0.1" },
     });
     clearTimeout(t);
     return res.status >= 200 && res.status < 400;

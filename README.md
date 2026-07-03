@@ -1,4 +1,4 @@
-# WebAudit
+# PixelForge
 
 Auditoría web automática: ingresás una URL y la app corre **5 módulos en paralelo** (SEO, Rendimiento, Accesibilidad, Seguridad y Código) y devuelve un reporte con puntaje y recomendaciones accionables.
 

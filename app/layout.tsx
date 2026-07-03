@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "WebAudit · Auditoría de sitios web",
+  title: "PixelForge · Auditoría de sitios web",
   description:
     "Auditá cualquier sitio web: SEO, performance, accesibilidad, seguridad y código. Reporte con puntaje y recomendaciones.",
 };

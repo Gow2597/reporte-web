@@ -230,7 +230,7 @@ async function linkOk(url: string): Promise<boolean> {
       method: "HEAD",
       redirect: "follow",
       signal: controller.signal,
-      headers: { "User-Agent": "WebAuditBot/0.1" },
+      headers: { "User-Agent": "PixelForgeBot/0.1" },
     });
     // Algunos servidores no soportan HEAD; reintentamos con GET liviano.
     if (res.status === 405 || res.status === 501) {
@@ -238,7 +238,7 @@ async function linkOk(url: string): Promise<boolean> {
         method: "GET",
         redirect: "follow",
         signal: controller.signal,
-        headers: { "User-Agent": "WebAuditBot/0.1" },
+        headers: { "User-Agent": "PixelForgeBot/0.1" },
       });
     }
     clearTimeout(t);

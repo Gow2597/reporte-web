@@ -43,7 +43,7 @@ async function main() {
     );
   }
 
-  console.log(`\n${c.bold}WebAudit · runner local${c.reset}`);
+  console.log(`\n${c.bold}PixelForge · runner local${c.reset}`);
   console.log(`${c.dim}URL objetivo: ${url}${c.reset}`);
   console.log(`${c.dim}Corriendo módulos (en orden real de finalización)…${c.reset}\n`);
 
